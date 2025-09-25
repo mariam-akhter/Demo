@@ -1,1 +1,1 @@
-print("Hello everyone\nI am Mariam")
+print("Hello everyone\nI am Mariam . I am learning Python")
